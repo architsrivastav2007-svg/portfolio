@@ -3,88 +3,693 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio</title>
+    <meta name="description" content="Premium developer and designer portfolio template. Clean, modern dark mode design system with gold accent details.">
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        *{
-            margin:0;
-            padding:0;
-        }
-        body{
-        background-color:rgb(0, 0, 33);
-        color:white;
-        font-family:'Poppins',sans-serif;
-         }  
-         nav{
-            display:flex;
-            justify-content:space-around; 
-            align-items:center;
-            height:80px;
-            background-color:rgb(1, 1, 86);
-            }
-        nav ul{
-            display:flex;
-            justify-content:center;
-        }
-        nav ul li{
-            list-style:none;
-            margin:0 23px;
-        }
-        .left{
-            font-size:1.5rem;
-        }
-        .firstsection{
-            display:flex;
-            justify-content:space-around;
-            align-items:center;
-            margin: 80px 0;
-        }
-        .firstsection > div{
-            width:35%;
-        
-        }
-        .leftsection{
-            font-size:3rem;
-            
-        }
-        .rightsection img{
-            width:100%;
-            
-        }
-        .purple{
-            color:rgb(170,107,228);
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="left">Archit's Portfolio</div>
-            <div class="right">
-                <ul>
-                    <li>Home</li>
-                    <li>About</li>
-                    <li>Services</li>
-                    <li>Projects</li>
-                    <li>Contact Me</li>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <a href="#home" class="logo">Archit's Portfolio</a>
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
-            </div>
-        </nav>
+            </nav>
+            <a href="#contact" class="btn btn-primary header-btn">Contact me <span class="btn-icon">→</span></a>
+        </div>
     </header>
+
     <main>
-        <section class="firstsection">
-            <div class="leftsection">
-                Hi,My name is <span class="purple">Archit</span> 
-                <div>and I am a passionate</div>
-                <div>Web Developer</div>
+        <!-- Hero Section -->
+        <section id="home" class="container">
+            <div class="hero-content">
+                <div class="badge-status">
+                    <span class="dot"></span>
+                    Available for projects
+                </div>
+                <h1 class="hero-title">
+                    Hi I am<br><span class="text-gold italic">Archit</span>
+                </h1>
+                <p class="hero-subtitle">Web Developer and Cloud & DevOps Enthusiast who will help you to BUILD and SCALE your Idea and Business  </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View my work <span class="btn-icon">→</span></a>
+                    <a href="#contact" class="btn btn-secondary">Get in touch</a>
+                </div>
             </div>
-            <div class="rightsection">
-                <img src="bg.png" alt="">
+            
+            <!-- Metrics Row -->
+            <div class="metrics-row">
+                <div class="metric-card">
+                    <div class="metric-line"></div>
+                    <p class="metric-label">Think</p>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-line"></div>
+                    <p class="metric-label">Build</p>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-line"></div>
+                    <p class="metric-label">Scale</p>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-line"></div>
+                    <p class="metric-label">Grow</p>
+                </div>
             </div>
 
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator" id="scroll-btn">
+                <span>SCROLL</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"/>
+                </svg>
+            </div>
         </section>
-    </main>
+
+        <!-- About Section -->
+        <section id="about" class="container section-padding">
+            <div class="section-tag">About Me</div>
+            <div class="about-grid">
+                <!-- Left side story -->
+                <div class="about-left">
+                    <h2 class="section-title">A little about <span class="text-gold italic">me</span>.</h2>
+                    <p class="about-text">
+                       Hi, I'm Archit—a full-stack web developer passionate about creating fast, reliable, and user-focused applications. I enjoy working across the entire development stack, from designing intuitive user interfaces to building secure back-end systems and deploying applications to the cloud.
+                    </p>
+                    <p class="about-text">
+                        I'm currently expanding my knowledge in cloud computing, DevOps, and AI, with the goal of building scalable software and infrastructure that can support real-world businesses. I believe the best way to learn is by building, which is why I'm constantly working on new projects and experimenting with modern technologies.
+                    </p>
+                    
+                    
+                </div>
+                
+                <!-- Right side details & skills -->
+                <div class="about-right">
+                    <div class="skills-container">
+                        <h3 class="skills-title">Skills</h3>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Frontend: HTML, CSS, JavaScript, React</span>
+                                
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-target="100%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Backend: Node.js, Express.js, REST APIs</span>
+                                
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-target="100%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Database: MongoDB, SQL</span>
+                               
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-target="100%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Cloud & DevOps: Linux, Git, Docker</span>
+                               
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-target="100%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Tools: GitHub, VS Code, Postman</span>
+                                
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-target="100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <p class="info-card-label">Location</p>
+                            <p class="info-card-value">Lucknow,India</p>
+                        </div>
+                        <div class="info-card">
+                            <p class="info-card-label">Availability</p>
+                            <p class="info-card-value">Open to work</p>
+                        </div>
+                        <!-- <div class="info-card">
+                            <p class="info-card-label">Experience</p>
+                            <p class="info-card-value"></p>
+                        </div>
+                        <div class="info-card">
+                            <p class="info-card-label">Languages</p>
+                            <p class="info-card-value">Add yours</p>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="container section-padding">
+            <div class="services-header">
+                <div class="section-tag">What I Do</div>
+                <h2 class="section-title">Services I offer</h2>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Full-Stack Web Development</h3>
+                    <p class="service-desc">Build responsive, secure, and scalable web applications using modern technologies.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            <path d="M2 12h20"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Database Design</h3>
+                    <p class="service-desc">Design and manage MongoDB databases with optimized schemas and efficient queries.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                            <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Website Deployment</h3>
+                    <p class="service-desc">Deploy and maintain web applications with proper domain configuration, SSL, and production-ready setups</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 2v20"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Website Maintenance</h3>
+                    <p class="service-desc">Provide ongoing updates, bug fixes, feature enhancements, and technical support for existing applications.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Performance & Security</h3>
+                    <p class="service-desc">Improve application performance and implement secure authentication, authorization, and best security practices.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">API Integration</h3>
+                    <p class="service-desc">Integrate third-party APIs such as payment gateways, authentication providers, maps, email services, and AI APIs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="container section-padding">
+            <div class="projects-header-wrapper">
+                <div>
+                    <div class="section-tag">My Work</div>
+                    <h2 class="section-title">Selected projects</h2>
+                </div>
+                
+                <!-- Category Filter -->
+                <ul class="filter-menu">
+                    <li><button class="filter-btn active" data-filter="all">All</button></li>
+                    <li><button class="filter-btn" data-filter="tag-one">Tag One</button></li>
+                    <li><button class="filter-btn" data-filter="tag-two">Tag Two</button></li>
+                    <li><button class="filter-btn" data-filter="tag-three">Tag Three</button></li>
+                    <li><button class="filter-btn" data-filter="tag-four">Tag Four</button></li>
+                </ul>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="tag-one">
+                    <div class="project-image-wrapper">
+                        <div class="project-tag-badge">Tag One</div>
+                        <svg class="project-image-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title One</h3>
+                        <p class="project-desc">Short project description. What did you build, what problem did it solve, and what was the outcome?</p>
+                        <ul class="project-tech-list">
+                            <li class="project-tech-badge">Tech A</li>
+                            <li class="project-tech-badge">Tech B</li>
+                            <li class="project-tech-badge">Tech C</li>
+                        </ul>
+                        <a href="#" class="project-link">
+                            View project 
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"/>
+                                <polyline points="7 7 17 7 17 17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="tag-two">
+                    <div class="project-image-wrapper">
+                        <div class="project-tag-badge">Tag Two</div>
+                        <svg class="project-image-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title Two</h3>
+                        <p class="project-desc">Short project description. What did you build, what problem did it solve, and what was the outcome?</p>
+                        <ul class="project-tech-list">
+                            <li class="project-tech-badge">Tech A</li>
+                            <li class="project-tech-badge">Tech B</li>
+                            <li class="project-tech-badge">Tech C</li>
+                        </ul>
+                        <a href="#" class="project-link">
+                            View project 
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"/>
+                                <polyline points="7 7 17 7 17 17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="tag-three">
+                    <div class="project-image-wrapper">
+                        <div class="project-tag-badge">Tag Three</div>
+                        <svg class="project-image-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title Three</h3>
+                        <p class="project-desc">Short project description. What did you build, what problem did it solve, and what was the outcome?</p>
+                        <ul class="project-tech-list">
+                            <li class="project-tech-badge">Tech A</li>
+                            <li class="project-tech-badge">Tech B</li>
+                            <li class="project-tech-badge">Tech C</li>
+                        </ul>
+                        <a href="#" class="project-link">
+                            View project 
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"/>
+                                <polyline points="7 7 17 7 17 17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="tag-four">
+                    <div class="project-image-wrapper">
+                        <div class="project-tag-badge">Tag Four</div>
+                        <svg class="project-image-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title Four</h3>
+                        <p class="project-desc">Short project description. What did you build, what problem did it solve, and what was the outcome?</p>
+                        <ul class="project-tech-list">
+                            <li class="project-tech-badge">Tech A</li>
+                            <li class="project-tech-badge">Tech B</li>
+                            <li class="project-tech-badge">Tech C</li>
+                        </ul>
+                        <a href="#" class="project-link">
+                            View project 
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"/>
+                                <polyline points="7 7 17 7 17 17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="tag-one">
+                    <div class="project-image-wrapper">
+                        <div class="project-tag-badge">Tag One</div>
+                        <svg class="project-image-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title Five</h3>
+                        <p class="project-desc">Short project description. What did you build, what problem did it solve, and what was the outcome?</p>
+                        <ul class="project-tech-list">
+                            <li class="project-tech-badge">Tech A</li>
+                            <li class="project-tech-badge">Tech B</li>
+                            <li class="project-tech-badge">Tech C</li>
+                        </ul>
+                        <a href="#" class="project-link">
+                            View project 
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"/>
+                                <polyline points="7 7 17 7 17 17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="tag-two">
+                    <div class="project-image-wrapper">
+                        <div class="project-tag-badge">Tag Two</div>
+                        <svg class="project-image-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title Six</h3>
+                        <p class="project-desc">Short project description. What did you build, what problem did it solve, and what was the outcome?</p>
+                        <ul class="project-tech-list">
+                            <li class="project-tech-badge">Tech A</li>
+                            <li class="project-tech-badge">Tech B</li>
+                            <li class="project-tech-badge">Tech C</li>
+                        </ul>
+                        <a href="#" class="project-link">
+                            View project 
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"/>
+                                <polyline points="7 7 17 7 17 17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container section-padding">
+            <div class="contact-grid">
+                <!-- Left side -->
+                <div class="contact-left">
+                    <div>
+                        <div class="section-tag">Get In Touch</div>
+                        <h2 class="section-title">Let's build something <span class="text-gold italic">together</span>.</h2>
+                    </div>
+                    <p class="contact-subtext">Have a project in mind? Send a message and I'll get back to you within 24 hours.</p>
+                    
+                    <div class="contact-info-list">
+                        <!-- Email -->
+                        <div class="contact-info-item">
+                            <div class="contact-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <span class="contact-info-label">Email</span>
+                                <a href="mailto:you@email.com" class="contact-info-value">architsrivastav2007@gmail.com</a>
+                            </div>
+                        </div>
+                        <!-- Phone -->
+                        <!-- <div class="contact-info-item">
+                            <div class="contact-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <span class="contact-info-label">Phone</span>
+                                <a href="tel:+10000000000" class="contact-info-value">+1 (000) 000-0000</a>
+                            </div>
+                        </div> -->
+                        <!-- Location -->
+                        <div class="contact-info-item">
+                            <div class="contact-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <span class="contact-info-label">Location</span>
+                                <span class="contact-info-value">Lucknow,India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right side Form -->
+                <!-- <div>
+                    <form class="contact-form" id="contact-form" action="#" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Name</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Your name" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="you@email.com" required autocomplete="email">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject" class="form-label">Subject</label>
+                            <input type="text" id="form-subject" class="form-input" placeholder="Project inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message" class="form-label">Message</label>
+                            <textarea id="form-message" class="form-message form-textarea" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <div id="form-status" class="form-status-msg">Message sent successfully!</div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Send message 
+                            <svg style="margin-left: 4px;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main> -->
+
+    <!-- Footer -->
+    <!-- <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>Your.</p>
+                <p style="margin-top: 8px;">&copy; 2026 Your Name. All rights reserved.</p>
+            </div>
+            <ul class="footer-nav">
+                <li><a href="#home" class="footer-link">Home</a></li>
+                <li><a href="#about" class="footer-link">About</a></li>
+                <li><a href="#services" class="footer-link">Services</a></li>
+                <li><a href="#projects" class="footer-link">Projects</a></li>
+                <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+        </div>
+    </footer> -->
+
+    <!-- Interactive Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Mobile Menu Toggle
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            
+            mobileToggle.addEventListener('click', () => {
+                mobileToggle.classList.toggle('open');
+                navMenu.classList.toggle('open');
+            });
+            
+            // Close mobile menu when clicking nav links
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileToggle.classList.remove('open');
+                    navMenu.classList.remove('open');
+                });
+            });
+
+            // 2. Header Scroll Effect
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // 3. Scroll Down Arrow Button click
+            const scrollBtn = document.getElementById('scroll-btn');
+            if (scrollBtn) {
+                scrollBtn.addEventListener('click', () => {
+                    document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+
+            // 4. Project Tag Filtering
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button state
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    // Filter project cards
+                    projectCards.forEach(card => {
+                        const cardCategory = card.getAttribute('data-category');
+                        
+                        if (filterValue === 'all' || cardCategory === filterValue) {
+                            card.style.display = 'flex';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 50);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // 5. Active Nav Link on Scroll & Animate Skills
+            const sections = document.querySelectorAll('section');
+            const skillProgressBars = document.querySelectorAll('.skill-progress');
+            let skillsAnimated = false;
+
+            const scrollHandler = () => {
+                let currentSectionId = 'home';
+                const scrollPos = window.scrollY + 200;
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.offsetHeight;
+                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                        currentSectionId = section.getAttribute('id');
+                    }
+                });
+
+                // Update nav link active state
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${currentSectionId}`) {
+                        link.classList.add('active');
+                    }
+                });
+
+                // Trigger skill bars animation when about section comes into view
+                const aboutSection = document.getElementById('about');
+                if (aboutSection) {
+                    const rect = aboutSection.getBoundingClientRect();
+                    const viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
+                    if (rect.top <= viewHeight * 0.75 && !skillsAnimated) {
+                        skillProgressBars.forEach(bar => {
+                            const targetVal = bar.getAttribute('data-target');
+                            bar.style.width = targetVal;
+                        });
+                        skillsAnimated = true;
+                    }
+                }
+            };
+
+            window.addEventListener('scroll', scrollHandler);
+            scrollHandler(); // run once on load
+
+            // 6. Contact Form Mock Submit Action
+            const contactForm = document.getElementById('contact-form');
+            const formStatus = document.getElementById('form-status');
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    // Show positive feedback
+                    formStatus.classList.add('success');
+                    
+                    // Reset fields
+                    contactForm.reset();
+
+                    // Hide status after 5 seconds
+                    setTimeout(() => {
+                        formStatus.classList.remove('success');
+                    }, 5000);
+                });
+            }
+        });
+    </script>
 </body>
 </html>
