@@ -1,0 +1,18 @@
+# OS metadata files
+.DS_Store
+Thumbs.db
+db.json
+*.log
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Agent IDE/system folders
+.gemini/
+.agents/
